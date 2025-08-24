@@ -1,0 +1,10 @@
+{% extends "layout.html" %}
+
+{% block content %}
+    <h2>Your Secret Link is Ready!</h2>
+    <p>Share this link. It will self-destruct after being viewed once.</p>
+    <div class="result-box">
+        <input type="text" value="{{ link }}" readonly>
+    </div>
+    <p><a href="{{ url_for('home') }}">Create another secret</a></p>
+{% endblock %}

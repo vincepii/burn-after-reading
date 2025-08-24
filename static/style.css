@@ -1,0 +1,87 @@
+/* General Body Styles */
+body {
+    background-color: #1a1a1a;
+    color: #00ff41; /* Bright green text */
+    font-family: 'Courier New', Courier, monospace;
+    margin: 0;
+    padding: 20px;
+}
+
+/* Main content container */
+.container {
+    max-width: 700px;
+    margin: 0 auto;
+    border: 1px solid #00ff41;
+    padding: 20px 40px;
+    box-shadow: 0 0 15px rgba(0, 255, 65, 0.3);
+}
+
+/* Title and Link Styles */
+h1 a {
+    color: #00ff41;
+    text-decoration: none;
+    font-size: 2.5em;
+    text-shadow: 0 0 5px #00ff41;
+}
+
+.subtitle {
+    margin-top: -10px;
+    color: #cccccc;
+    font-style: italic;
+}
+
+hr {
+    border: none;
+    border-top: 1px dashed #00ff41;
+    margin: 20px 0;
+}
+
+/* Form Elements */
+textarea {
+    width: 100%;
+    background-color: #2b2b2b;
+    color: #e0e0e0;
+    border: 1px solid #00ff41;
+    padding: 10px;
+    font-family: inherit;
+    font-size: 1em;
+    resize: vertical;
+    margin-bottom: 15px;
+}
+
+button {
+    background-color: #00ff41;
+    color: #1a1a1a;
+    border: none;
+    padding: 10px 20px;
+    font-family: inherit;
+    font-size: 1.1em;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s, box-shadow 0.3s;
+}
+
+button:hover {
+    background-color: #ffffff;
+    box-shadow: 0 0 10px rgba(0, 255, 65, 0.7);
+}
+
+/* Result and Secret Display Boxes */
+.result-box input {
+    width: 100%;
+    background-color: #2b2b2b;
+    color: #e0e0e0;
+    border: 1px solid #00ff41;
+    padding: 10px;
+    font-family: inherit;
+    font-size: 1em;
+}
+
+.secret-box {
+    background-color: #2b2b2b;
+    border: 1px dashed #cccccc;
+    padding: 20px;
+    white-space: pre-wrap; /* Allows text to wrap */
+    word-wrap: break-word; /* Breaks long words */
+    min-height: 100px;
+}

@@ -1,0 +1,10 @@
+{% extends "layout.html" %}
+
+{% block content %}
+    <h2>Create a New Secret</h2>
+    <p>Write your secret message below. You will get a unique link that can only be viewed once.</p>
+    <form action="{{ url_for('submit_secret') }}" method="post">
+        <textarea name="secret_text" rows="10" placeholder="Your secret message here..."></textarea>
+        <button type="submit">Create Secret Link</button>
+    </form>
+{% endblock %}

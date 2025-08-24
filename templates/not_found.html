@@ -1,0 +1,7 @@
+{% extends "layout.html" %}
+
+{% block content %}
+    <h2>Message Not Found</h2>
+    <p>This secret may have already been viewed and destroyed, or the link may be incorrect.</p>
+    <p><a href="{{ url_for('home') }}">Create a new secret</a></p>
+{% endblock %}

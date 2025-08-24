@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SecretShare - Burn After Reading</title>
+    <!-- Link to the CSS file for styling -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <h1><a href="{{ url_for('home') }}">SecretShare</a></h1>
+        <p class="subtitle">Burn-After-Reading Messenger</p>
+        <hr>
+        <!-- This is where the content of other pages will be injected -->
+        {% block content %}{% endblock %}
+    </div>
+</body>
+</html>
